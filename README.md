@@ -1,0 +1,2 @@
+# AI-Powered facial recognition for missing person
+AI-powered facial recognition for missing persons helps identify individuals by analyzing facial features from photos, videos or live camera footage. The system matches faces with a database of missing people, enabling faster and more accurate tracking. This technology supports authorities and families by improving search efficiency and increasing the chances of locating missing individuals quickly.
